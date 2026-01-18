@@ -1,0 +1,15 @@
+
+import React from 'react';
+
+interface ErrorDisplayProps {
+  error: string;
+}
+
+export const ErrorDisplay: React.FC<ErrorDisplayProps> = ({ error }) => {
+  return (
+    <div className="bg-red-900/50 border border-red-500 text-red-300 px-4 py-3 rounded-lg relative" role="alert">
+      <strong className="font-bold">Oops! </strong>
+      <span className="block sm:inline">{error}</span>
+    </div>
+  );
+};
